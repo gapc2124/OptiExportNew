@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OptiExport 3D - Dashboard</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            📦 OptiExport
+        </div>
+        
+        <div class="menu">
+            <h3>Control de Carga</h3>
+            <div class="input-group">
+                <label>ID del Pedido:</label>
+                <input type="text" id="orderInput" value="ORD-2025-001" readonly>
+            </div>
+            <button id="btnOptimizar" class="btn-primary">
+                ✨ Calcular Estiba
+            </button>
+        </div>
+
+        <div class="stats-card" id="statsCard" style="display:none;">
+            <h3>Resumen</h3>
+            <p>📦 Cajas: <span id="statCount">0</span></p>
+            <p>📏 Ocupación: <span id="statVol">0%</span></p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1>Visualizador de Contenedores 3D</h1>
+            <div class="status-badge">Sistema en Línea</div>
+        </header>
+
+        <div class="viewer-container" id="viewer3D">
+            <div class="placeholder-text">
+                Presiona "Calcular Estiba" para cargar el gemelo digital.
+            </div>
+        </div>
+    </main>
+
+    <script src="js/viewer.js"></script>
+</body>
+</html>
